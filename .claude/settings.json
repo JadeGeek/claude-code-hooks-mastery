@@ -2,6 +2,8 @@
   "env": {
     "ANTHROPIC_BASE_URL": "http://127.0.0.1:3456",
     "ANTHROPIC_AUTH_TOKEN": "dummy",
+    "ANTHROPIC_MODEL": "gpt-5-chat",
+    "ANTHROPIC_SMALL_FAST_MODEL": "gpt-5-chat",
     "DISABLE_NON_ESSENTIAL_MODEL_CALLS": "1",
     "DISABLE_TELEMETRY": "1",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
@@ -113,4 +115,3 @@
     ]
   }
 }
-
